@@ -17,7 +17,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 
 ### 1.2 Ağ cihazları
 - [x] Hub
-- [x] [Switch](01-ag-temelleri/03-switch.md)
+- [x] Switch
   - [x] MAC tablosu, öğrenme, flooding, aging time
   - [x] Collision domain ve broadcast domain
   - [x] Unicast, broadcast, multicast
@@ -25,7 +25,8 @@ sonra burada kendi cümlelerimle özetliyorum.
   - [x] Yönetilen ve yönetilmeyen switch
   - [x] Kablo bağlantısı: düz kablo, çapraz kablo, Auto-MDIX
   - [x] Kablolu bağlantı ile Wi-Fi farkı
-- [x] [Lab 1: Switch ve MAC tablosu (Packet Tracer)]
+- [ ] Lab 1: Switch ve MAC tablosu (Packet Tracer)
+- [x] [Lab 2: Hub ve switch karşılaştırması (Packet Tracer)](01-ag-temelleri/lab-02-hub-ve-switch.md)
 - [ ] Router, routing table, default gateway
 - [ ] Lab 2: İki ağı router ile bağlamak (Packet Tracer)
 - [ ] Modem ve access point
