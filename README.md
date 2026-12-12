@@ -17,7 +17,7 @@ sonra burada kendi cümlelerimle özetliyorum.
 
 ### 1.2 Ağ cihazları
 - [x] Hub
-- [x] Switch
+- [x] [Switch](01-ag-temelleri/03-switch.md)
   - [x] MAC tablosu, öğrenme, flooding, aging time
   - [x] Collision domain ve broadcast domain
   - [x] Unicast, broadcast, multicast
